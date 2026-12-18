@@ -1,0 +1,18 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+*.bak
+
+# MATLAB temporary and compiled files
+*.mex*
+*.slxc
+
+# MATLAB generated folders
+slprj/
+sccprj/
+codegen/
+
+# MATLAB temporary cache
+*.slx.r*
+*.mdl.r*
